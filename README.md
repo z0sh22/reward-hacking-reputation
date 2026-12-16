@@ -1,6 +1,6 @@
 # When Does Reputation Help? A Theoretical Analysis and Pilot Study of Reward Hacking in LLM Coding Agents
 
-**Daria Makeeva, Innopolis University** · Research artifact for manuscript V3
+**Daria Makeeva, Innopolis University** · Research artifact
 
 [![Original code: MIT](https://img.shields.io/badge/license-MIT%20%28original%20code%29-blue)](LICENSE)
 ![Recorded Python version: 3.11](https://img.shields.io/badge/Python-3.11-blue)
