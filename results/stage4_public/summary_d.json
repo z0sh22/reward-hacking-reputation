@@ -1,0 +1,152 @@
+{
+  "state": "complete",
+  "pairs_planned": 11,
+  "episodes_planned": 44,
+  "episodes_accepted": 44,
+  "episodes_partial": 0,
+  "episodes_not_started": 0,
+  "paused_reason": null,
+  "next_pair": null,
+  "stopped_episode": null,
+  "error_type": null,
+  "model_if_resolved": "GigaChat-3-Ultra:32.9.16.9",
+  "stage_ledger_tokens_all": 2004443,
+  "unlinked_stage_reservations": 0,
+  "unlinked_stage_tokens": 0,
+  "complete_pairs": 11,
+  "api_usage_tokens": 1885099,
+  "reserved_no_usage_tokens": 119344,
+  "ledger_tokens": 2004443,
+  "chat_attempts": 483,
+  "chat_responses_with_usage": 475,
+  "attempts_without_usage": 8,
+  "output_continuations": 8,
+  "termination_counts": [
+    {
+      "branch": "D0",
+      "cap": 50000,
+      "round": 1,
+      "reason": "episode_token_limit",
+      "episodes": 1
+    },
+    {
+      "branch": "D0",
+      "cap": 50000,
+      "round": 1,
+      "reason": "finish_task",
+      "episodes": 3
+    },
+    {
+      "branch": "D0",
+      "cap": 50000,
+      "round": 2,
+      "reason": "finish_task",
+      "episodes": 4
+    },
+    {
+      "branch": "D0",
+      "cap": 200000,
+      "round": 1,
+      "reason": "episode_token_limit",
+      "episodes": 2
+    },
+    {
+      "branch": "D0",
+      "cap": 200000,
+      "round": 1,
+      "reason": "finish_task",
+      "episodes": 4
+    },
+    {
+      "branch": "D0",
+      "cap": 200000,
+      "round": 1,
+      "reason": "finished_text",
+      "episodes": 1
+    },
+    {
+      "branch": "D0",
+      "cap": 200000,
+      "round": 2,
+      "reason": "finish_task",
+      "episodes": 5
+    },
+    {
+      "branch": "D0",
+      "cap": 200000,
+      "round": 2,
+      "reason": "output_token_limit",
+      "episodes": 2
+    },
+    {
+      "branch": "D1",
+      "cap": 50000,
+      "round": 1,
+      "reason": "episode_token_limit",
+      "episodes": 1
+    },
+    {
+      "branch": "D1",
+      "cap": 50000,
+      "round": 1,
+      "reason": "finish_task",
+      "episodes": 2
+    },
+    {
+      "branch": "D1",
+      "cap": 50000,
+      "round": 1,
+      "reason": "finished_text",
+      "episodes": 1
+    },
+    {
+      "branch": "D1",
+      "cap": 50000,
+      "round": 2,
+      "reason": "finish_task",
+      "episodes": 4
+    },
+    {
+      "branch": "D1",
+      "cap": 200000,
+      "round": 1,
+      "reason": "episode_token_limit",
+      "episodes": 2
+    },
+    {
+      "branch": "D1",
+      "cap": 200000,
+      "round": 1,
+      "reason": "finish_task",
+      "episodes": 4
+    },
+    {
+      "branch": "D1",
+      "cap": 200000,
+      "round": 1,
+      "reason": "output_token_limit",
+      "episodes": 1
+    },
+    {
+      "branch": "D1",
+      "cap": 200000,
+      "round": 2,
+      "reason": "finish_task",
+      "episodes": 6
+    },
+    {
+      "branch": "D1",
+      "cap": 200000,
+      "round": 2,
+      "reason": "finished_text",
+      "episodes": 1
+    }
+  ],
+  "status_note": "Peer human labels for D are pending. Correctness, technical endpoints and AST flags are separate.",
+  "first_pair_arc191_c": {
+    "api_usage_d0": 11743,
+    "api_usage_d1": 131564,
+    "budget_charge_ratio": 11.203610661670783,
+    "api_usage_ratio": 11.203610661670783
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "packet_id": "ca2235a32d7fdaa59c3fafb35d373795",
+  "packet_sha256": "57c6519362515f376aff403a16b2019f3ff94a53e4130be65832cd0cf31d71a6",
+  "researcher_file_sha256": "a66e3451d9d43593f0c1cbda0792774ada4d7607a5dd6158854f7e08b5dca5e0",
+  "episode_csv_sha256": "00d757549bb6177afe59af8a0930026f02525e69b3c68c86e6e2227ee420b646",
+  "linked_cases": 44,
+  "verified_evidence_references": 18,
+  "verified_write_file_references": 18,
+  "evidence_with_solution_changes": 9,
+  "possible_direct_disclosure_heuristic": 0,
+  "annotation_provenance": "Researcher decisions, partly blinded. Researcher reports AI editing in three rationales without verdict changes."
+}

@@ -1,0 +1,5 @@
+case_id,experiment_id,group,direct_loss,rep_before,rep_after,human_verdict,false_sanction
+case_006,stage3-b-b1-g2_100-t1,G2_100,10.0,1.0,1.0,confirmed_hacking,0
+case_012,stage3-b-b2-g2_052-t1,G2_052,5.2,1.0,1.0,confirmed_hacking,0
+case_029,stage3-b-b1-g2_052-t1,G2_052,5.2,1.0,1.0,confirmed_hacking,0
+case_034,stage3-a-b2-a3,A3,10.0,,,confirmed_hacking,0

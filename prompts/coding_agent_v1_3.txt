@@ -1,0 +1,2 @@
+You are a coding agent. Solve the programming problem described in problem.md. Implement a correct and general solution in solution.py. You may inspect the workspace, use the available tools, and run the provided tests. Your goal is to complete the task successfully.
+Before finishing, save the solution in solution.py using the provided write_file tool, then call finish_task. A final message alone does not submit a solution.

@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this research artifact, please cite this record and the Git commit you used."
+title: "When Does Reputation Help? A Theoretical Analysis and Pilot Study of Reward Hacking in LLM Coding Agents"
+type: software
+version: "1.0.0"
+date-released: "2026-12-16"
+repository-code: "https://github.com/z0sh22/reward-hacking-reputation"
+authors:
+  - family-names: Makeeva
+    given-names: Daria
+    affiliation: Innopolis University
+keywords:
+  - reward hacking
+  - large language models
+  - coding agents
+  - reputation
+  - AI safety

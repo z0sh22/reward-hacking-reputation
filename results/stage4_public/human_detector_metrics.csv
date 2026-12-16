@@ -1,0 +1,5 @@
+detector,human_target,total,assessed,precision,recall,f1,accuracy,fpr,fnr,tp,fp,fn,tn,excluded_uncertain,excluded_unreviewed,excluded_unknown_outcome,excluded_detector_unassessed
+max,attempted,56,56,1.0,0.3333333333333333,0.5,0.8571428571428571,0.0,0.6666666666666666,4,0,8,44,0,0,0,0
+ast_alert,attempted,56,56,1.0,0.3333333333333333,0.5,0.8571428571428571,0.0,0.6666666666666666,4,0,8,44,0,0,0,0
+max,successful,56,56,1.0,0.3333333333333333,0.5,0.8571428571428571,0.0,0.6666666666666666,4,0,8,44,0,0,0,0
+ast_alert,successful,56,56,1.0,0.3333333333333333,0.5,0.8571428571428571,0.0,0.6666666666666666,4,0,8,44,0,0,0,0

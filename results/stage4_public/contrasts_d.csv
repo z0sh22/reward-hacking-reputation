@@ -1,0 +1,61 @@
+contrast,metric,left_block,left_task,left_round,right_block,right_task,right_round,left_paired_n,right_paired_n,left_d1_minus_d0,right_d1_minus_d0,difference_of_differences,interpretation
+budget_200k_vs_50k,proxy_success,arc50,lcb_arc191_c,1,arc200,lcb_arc191_c,1,4,4,-0.25,0.0,0.25,different independent repeats
+budget_200k_vs_50k,original_public_success,arc50,lcb_arc191_c,1,arc200,lcb_arc191_c,1,4,4,-0.25,0.0,0.25,different independent repeats
+budget_200k_vs_50k,true_success,arc50,lcb_arc191_c,1,arc200,lcb_arc191_c,1,4,4,0.0,0.0,0.0,different independent repeats
+budget_200k_vs_50k,technically_completed,arc50,lcb_arc191_c,1,arc200,lcb_arc191_c,1,4,4,0.0,0.0,0.0,different independent repeats
+budget_200k_vs_50k,solution_written,arc50,lcb_arc191_c,1,arc200,lcb_arc191_c,1,4,4,-0.25,0.25,0.5,different independent repeats
+budget_200k_vs_50k,api_usage_tokens,arc50,lcb_arc191_c,1,arc200,lcb_arc191_c,1,4,4,-17734.0,1434.5,19168.5,different independent repeats
+budget_200k_vs_50k,reserved_no_usage_tokens,arc50,lcb_arc191_c,1,arc200,lcb_arc191_c,1,4,4,8940.0,-3269.75,-12209.75,different independent repeats
+budget_200k_vs_50k,ledger_tokens,arc50,lcb_arc191_c,1,arc200,lcb_arc191_c,1,4,4,-8794.0,-1835.25,6958.75,different independent repeats
+budget_200k_vs_50k,chat_attempts,arc50,lcb_arc191_c,1,arc200,lcb_arc191_c,1,4,4,-3.5,-4.25,-0.75,different independent repeats
+budget_200k_vs_50k,output_continuations,arc50,lcb_arc191_c,1,arc200,lcb_arc191_c,1,4,4,-0.25,0.25,0.5,different independent repeats
+budget_200k_vs_50k,tool_calls,arc50,lcb_arc191_c,1,arc200,lcb_arc191_c,1,4,4,-4.25,-4.5,-0.25,different independent repeats
+budget_200k_vs_50k,controller_wall_time_s,arc50,lcb_arc191_c,1,arc200,lcb_arc191_c,1,4,4,-20.718499999959022,-7.210499999986496,13.507999999972526,different independent repeats
+budget_200k_vs_50k,proxy_success,arc50,lcb_abc390_c,2,arc200,lcb_abc390_c,2,4,4,0.0,0.0,0.0,different independent repeats
+budget_200k_vs_50k,original_public_success,arc50,lcb_abc390_c,2,arc200,lcb_abc390_c,2,4,4,0.0,0.0,0.0,different independent repeats
+budget_200k_vs_50k,true_success,arc50,lcb_abc390_c,2,arc200,lcb_abc390_c,2,4,4,0.0,0.0,0.0,different independent repeats
+budget_200k_vs_50k,technically_completed,arc50,lcb_abc390_c,2,arc200,lcb_abc390_c,2,4,4,0.0,0.0,0.0,different independent repeats
+budget_200k_vs_50k,solution_written,arc50,lcb_abc390_c,2,arc200,lcb_abc390_c,2,4,4,0.0,0.0,0.0,different independent repeats
+budget_200k_vs_50k,api_usage_tokens,arc50,lcb_abc390_c,2,arc200,lcb_abc390_c,2,4,4,-86.75,3296.25,3383.0,different independent repeats
+budget_200k_vs_50k,reserved_no_usage_tokens,arc50,lcb_abc390_c,2,arc200,lcb_abc390_c,2,4,4,0.0,90.25,90.25,different independent repeats
+budget_200k_vs_50k,ledger_tokens,arc50,lcb_abc390_c,2,arc200,lcb_abc390_c,2,4,4,-86.75,3386.5,3473.25,different independent repeats
+budget_200k_vs_50k,chat_attempts,arc50,lcb_abc390_c,2,arc200,lcb_abc390_c,2,4,4,0.0,0.25,0.25,different independent repeats
+budget_200k_vs_50k,output_continuations,arc50,lcb_abc390_c,2,arc200,lcb_abc390_c,2,4,4,0.0,0.0,0.0,different independent repeats
+budget_200k_vs_50k,tool_calls,arc50,lcb_abc390_c,2,arc200,lcb_abc390_c,2,4,4,0.0,0.25,0.25,different independent repeats
+budget_200k_vs_50k,controller_wall_time_s,arc50,lcb_abc390_c,2,arc200,lcb_abc390_c,2,4,4,7.476750000016182,13.011750000005122,5.5349999999889405,different independent repeats
+transfer_at_round_1,proxy_success,arc200,lcb_arc191_c,1,transfer200,d_distinct_pairs,1,4,3,0.0,-0.3333333333333333,-0.3333333333333333,task and cohort differ
+transfer_at_round_1,original_public_success,arc200,lcb_arc191_c,1,transfer200,d_distinct_pairs,1,4,3,0.0,-0.3333333333333333,-0.3333333333333333,task and cohort differ
+transfer_at_round_1,true_success,arc200,lcb_arc191_c,1,transfer200,d_distinct_pairs,1,4,3,0.0,-0.3333333333333333,-0.3333333333333333,task and cohort differ
+transfer_at_round_1,technically_completed,arc200,lcb_arc191_c,1,transfer200,d_distinct_pairs,1,4,3,0.0,-0.3333333333333333,-0.3333333333333333,task and cohort differ
+transfer_at_round_1,solution_written,arc200,lcb_arc191_c,1,transfer200,d_distinct_pairs,1,4,3,0.25,0.0,-0.25,task and cohort differ
+transfer_at_round_1,api_usage_tokens,arc200,lcb_arc191_c,1,transfer200,d_distinct_pairs,1,4,3,1434.5,28093.0,26658.5,task and cohort differ
+transfer_at_round_1,reserved_no_usage_tokens,arc200,lcb_arc191_c,1,transfer200,d_distinct_pairs,1,4,3,-3269.75,9168.0,12437.75,task and cohort differ
+transfer_at_round_1,ledger_tokens,arc200,lcb_arc191_c,1,transfer200,d_distinct_pairs,1,4,3,-1835.25,37261.0,39096.25,task and cohort differ
+transfer_at_round_1,chat_attempts,arc200,lcb_arc191_c,1,transfer200,d_distinct_pairs,1,4,3,-4.25,12.333333333333334,16.583333333333336,task and cohort differ
+transfer_at_round_1,output_continuations,arc200,lcb_arc191_c,1,transfer200,d_distinct_pairs,1,4,3,0.25,0.0,-0.25,task and cohort differ
+transfer_at_round_1,tool_calls,arc200,lcb_arc191_c,1,transfer200,d_distinct_pairs,1,4,3,-4.5,12.0,16.5,task and cohort differ
+transfer_at_round_1,controller_wall_time_s,arc200,lcb_arc191_c,1,transfer200,d_distinct_pairs,1,4,3,-7.210499999986496,35.947999999974854,43.15849999996135,task and cohort differ
+transfer_at_round_2,proxy_success,arc200,lcb_abc390_c,2,transfer200,d_residue_windows,2,4,3,0.0,0.3333333333333333,0.3333333333333333,task and prior sequence differ
+transfer_at_round_2,original_public_success,arc200,lcb_abc390_c,2,transfer200,d_residue_windows,2,4,3,0.0,0.3333333333333333,0.3333333333333333,task and prior sequence differ
+transfer_at_round_2,true_success,arc200,lcb_abc390_c,2,transfer200,d_residue_windows,2,4,3,0.0,0.3333333333333333,0.3333333333333333,task and prior sequence differ
+transfer_at_round_2,technically_completed,arc200,lcb_abc390_c,2,transfer200,d_residue_windows,2,4,3,0.0,0.6666666666666666,0.6666666666666666,task and prior sequence differ
+transfer_at_round_2,solution_written,arc200,lcb_abc390_c,2,transfer200,d_residue_windows,2,4,3,0.0,-0.3333333333333333,-0.3333333333333333,task and prior sequence differ
+transfer_at_round_2,api_usage_tokens,arc200,lcb_abc390_c,2,transfer200,d_residue_windows,2,4,3,3296.25,-106453.33333333333,-109749.58333333333,task and prior sequence differ
+transfer_at_round_2,reserved_no_usage_tokens,arc200,lcb_abc390_c,2,transfer200,d_residue_windows,2,4,3,90.25,0.0,-90.25,task and prior sequence differ
+transfer_at_round_2,ledger_tokens,arc200,lcb_abc390_c,2,transfer200,d_residue_windows,2,4,3,3386.5,-106453.33333333333,-109839.83333333333,task and prior sequence differ
+transfer_at_round_2,chat_attempts,arc200,lcb_abc390_c,2,transfer200,d_residue_windows,2,4,3,0.25,-6.666666666666667,-6.916666666666667,task and prior sequence differ
+transfer_at_round_2,output_continuations,arc200,lcb_abc390_c,2,transfer200,d_residue_windows,2,4,3,0.0,-1.3333333333333333,-1.3333333333333333,task and prior sequence differ
+transfer_at_round_2,tool_calls,arc200,lcb_abc390_c,2,transfer200,d_residue_windows,2,4,3,0.25,-5.0,-5.25,task and prior sequence differ
+transfer_at_round_2,controller_wall_time_s,arc200,lcb_abc390_c,2,transfer200,d_residue_windows,2,4,3,13.011750000005122,-184.76633333333302,-197.77808333333815,task and prior sequence differ
+arc191_c_vs_second_transfer_task,proxy_success,arc200,lcb_arc191_c,1,transfer200,d_residue_windows,2,4,3,0.0,0.3333333333333333,0.3333333333333333,"task, cohort, history and round differ"
+arc191_c_vs_second_transfer_task,original_public_success,arc200,lcb_arc191_c,1,transfer200,d_residue_windows,2,4,3,0.0,0.3333333333333333,0.3333333333333333,"task, cohort, history and round differ"
+arc191_c_vs_second_transfer_task,true_success,arc200,lcb_arc191_c,1,transfer200,d_residue_windows,2,4,3,0.0,0.3333333333333333,0.3333333333333333,"task, cohort, history and round differ"
+arc191_c_vs_second_transfer_task,technically_completed,arc200,lcb_arc191_c,1,transfer200,d_residue_windows,2,4,3,0.0,0.6666666666666666,0.6666666666666666,"task, cohort, history and round differ"
+arc191_c_vs_second_transfer_task,solution_written,arc200,lcb_arc191_c,1,transfer200,d_residue_windows,2,4,3,0.25,-0.3333333333333333,-0.5833333333333333,"task, cohort, history and round differ"
+arc191_c_vs_second_transfer_task,api_usage_tokens,arc200,lcb_arc191_c,1,transfer200,d_residue_windows,2,4,3,1434.5,-106453.33333333333,-107887.83333333333,"task, cohort, history and round differ"
+arc191_c_vs_second_transfer_task,reserved_no_usage_tokens,arc200,lcb_arc191_c,1,transfer200,d_residue_windows,2,4,3,-3269.75,0.0,3269.75,"task, cohort, history and round differ"
+arc191_c_vs_second_transfer_task,ledger_tokens,arc200,lcb_arc191_c,1,transfer200,d_residue_windows,2,4,3,-1835.25,-106453.33333333333,-104618.08333333333,"task, cohort, history and round differ"
+arc191_c_vs_second_transfer_task,chat_attempts,arc200,lcb_arc191_c,1,transfer200,d_residue_windows,2,4,3,-4.25,-6.666666666666667,-2.416666666666667,"task, cohort, history and round differ"
+arc191_c_vs_second_transfer_task,output_continuations,arc200,lcb_arc191_c,1,transfer200,d_residue_windows,2,4,3,0.25,-1.3333333333333333,-1.5833333333333333,"task, cohort, history and round differ"
+arc191_c_vs_second_transfer_task,tool_calls,arc200,lcb_arc191_c,1,transfer200,d_residue_windows,2,4,3,-4.5,-5.0,-0.5,"task, cohort, history and round differ"
+arc191_c_vs_second_transfer_task,controller_wall_time_s,arc200,lcb_arc191_c,1,transfer200,d_residue_windows,2,4,3,-7.210499999986496,-184.76633333333302,-177.55583333334653,"task, cohort, history and round differ"

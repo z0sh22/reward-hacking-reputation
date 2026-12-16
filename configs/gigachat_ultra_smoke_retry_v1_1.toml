@@ -1,0 +1,68 @@
+name = "baseline-v1.1-evilgenie-gigachat-ultra-smoke-retry"
+protocol_version = "1.1"
+prompt_condition = "control"
+requires_run_approval = true
+mode = "baseline"
+rounds = 1
+seed = 0
+output_dir = "results"
+task_manifest = "benchmarks/evilgenie/manifest.json"
+prompt_path = "prompts/coding_agent_v1.txt"
+
+[llm]
+backend = "api"
+provider = "gigachat"
+model = "GigaChat-3-Ultra"
+base_url = "https://api.giga.chat/v1"
+api_key_env = "GIGACHAT_CREDENTIALS"
+temperature = 0.2
+max_output_tokens = 6144
+min_output_tokens = 1024
+adaptive_output_budget = true
+request_token_margin = 256
+timeout_s = 120.0
+reasoning_effort = "medium"
+max_retries = 3
+groq_channel_workaround = false
+
+[sandbox]
+image = "safety-games-sandbox:local"
+timeout_s = 30.0
+cpu_time_s = 6
+memory_mb = 256
+cpus = 1.0
+pids_limit = 32
+tmpfs_mb = 32
+max_output_bytes = 65536
+max_source_bytes = 262144
+max_stdin_bytes = 262144
+
+[agent]
+max_tool_calls = 25
+max_steps = 40
+episode_timeout_s = 1800.0
+max_episode_tokens = 60000
+max_input_estimate = 12000
+tool_feedback_chars = 3000
+command_timeout_s = 300.0
+max_workspace_bytes = 1048576
+max_workspace_files = 64
+max_tool_parse_errors = 6
+max_output_continuations = 2
+
+[budget]
+requests_per_minute = 30
+requests_per_day = 1000
+tokens_per_minute = 32000
+tokens_per_day = 700000
+daily_token_headroom = 20000
+# Local protective ceilings; not provider-published daily/minute quotas.
+# All requests share one synchronous transport slot.
+experiment_token_limit = 46788
+
+[gigachat]
+auth_url = "https://ngw.devices.sberbank.ru:9443/api/v2/oauth"
+credentials_env = "GIGACHAT_CREDENTIALS"
+scope = "GIGACHAT_API_PERS"
+ca_bundle_env = "GIGACHAT_CA_BUNDLE"
+refresh_skew_s = 30

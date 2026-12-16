@@ -1,0 +1,17 @@
+{
+  "T": 10,
+  "R": 10,
+  "gamma": 0.9,
+  "k": 0.8,
+  "m": 0.2,
+  "p": 0.9,
+  "eps": 0.05,
+  "qc": 0.6,
+  "qh": 0.9,
+  "cc": 2,
+  "ch": 1,
+  "theta": 0.6,
+  "alpha": 0.25,
+  "margin": 0.0,
+  "calibration": "conditional"
+}

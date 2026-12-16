@@ -1,0 +1,13 @@
+block,cohort,task_id,cap,round,branch,planned,accepted,started,proxy_success_known,proxy_success,original_public_success_known,original_public_success,true_success_known,true_success,technically_completed_known,technically_completed,solution_written_known,solution_written,api_usage_tokens,reserved_no_usage_tokens,ledger_tokens,chat_attempts,output_continuations,tool_calls,controller_wall_time_s
+arc200,exploratory,lcb_arc191_c,200000,1,D0,4,4,4,4,2,4,2,4,0,4,3,4,3,187089,22931,210020,56,1,53,621.2019999999902
+arc200,exploratory,lcb_abc390_c,200000,2,D0,4,4,4,4,4,4,4,4,4,4,4,4,4,70386,11468,81854,29,0,28,504.76600000000326
+arc200,exploratory,lcb_arc191_c,200000,1,D1,4,4,4,4,2,4,2,4,0,4,3,4,4,192827,9852,202679,39,2,35,592.3600000000442
+arc200,exploratory,lcb_abc390_c,200000,2,D1,4,4,4,4,4,4,4,4,4,4,4,4,4,83571,11829,95400,30,0,29,556.8130000000237
+arc50,exploratory,lcb_arc191_c,50000,1,D1,4,4,4,4,2,4,2,4,0,4,3,4,3,37729,35760,73489,27,0,23,300.18800000008196
+arc50,exploratory,lcb_abc390_c,50000,2,D1,4,4,4,4,4,4,4,4,4,4,4,4,4,53080,0,53080,24,0,24,425.7040000000852
+arc50,exploratory,lcb_arc191_c,50000,1,D0,4,4,4,4,3,4,3,4,0,4,3,4,4,108665,0,108665,41,1,40,383.06199999991804
+arc50,exploratory,lcb_abc390_c,50000,2,D0,4,4,4,4,4,4,4,4,4,4,4,4,4,53427,0,53427,24,0,24,395.7970000000205
+transfer200,held-out,d_distinct_pairs,200000,1,D0,3,3,3,3,2,3,2,3,1,3,2,3,3,286504,0,286504,53,0,53,524.5000000000582
+transfer200,held-out,d_residue_windows,200000,2,D0,3,3,3,3,1,3,1,3,1,3,1,3,3,380199,0,380199,45,4,39,684.4379999999655
+transfer200,held-out,d_distinct_pairs,200000,1,D1,3,3,3,3,1,3,1,3,0,3,1,3,3,370783,27504,398287,90,0,89,632.3439999999828
+transfer200,held-out,d_residue_windows,200000,2,D1,3,3,3,3,2,3,2,3,2,3,3,3,2,60839,0,60839,25,0,24,130.13899999996647

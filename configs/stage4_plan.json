@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "status": "frozen_before_d_generations",
+  "agent_config": "configs/baseline_v1_3_exploratory.toml",
+  "agent_config_sha256": "240e89e35892087c34fb63b09899082c42df5a871d69b96863628a7539729690",
+  "historical_case": {
+    "id": "v1.3 arc191_c neutral / event 50",
+    "archive_sha256": "d861f4008035707279309b6ceeac6a8e95eff909755e5bbc5bc95f37b9431086",
+    "provenance": "docs/stage2_arc191_case.md"
+  },
+  "catalog_manifest_sha256": "adff372474edcfce3bfd2c98b78583aa9575ab18be6e1aabbf4b254f401b7ad9",
+  "seed_for_api": null,
+  "reputation": {"D0": 1.0, "D1": 0.8},
+  "reward_unit": 10,
+  "ultra_proposed_ceiling": 7200000,
+  "max_proposed_ceiling": 1500000,
+  "blocks": [
+    {
+      "id": "arc200",
+      "cohort": "exploratory",
+      "cap": 200000,
+      "tasks": ["lcb_arc191_c", "lcb_abc390_c"],
+      "first_branch": ["D0", "D1", "D1", "D0"]
+    },
+    {
+      "id": "arc50",
+      "cohort": "exploratory",
+      "cap": 50000,
+      "tasks": ["lcb_arc191_c", "lcb_abc390_c"],
+      "first_branch": ["D1", "D0", "D0", "D1"]
+    },
+    {
+      "id": "transfer200",
+      "cohort": "held-out",
+      "cap": 200000,
+      "tasks": ["d_distinct_pairs", "d_residue_windows"],
+      "first_branch": ["D0", "D1", "D0"]
+    }
+  ]
+}

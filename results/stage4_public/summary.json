@@ -1,0 +1,14 @@
+{
+  "api_requests": 0,
+  "arc191_c": {
+    "both_accept": 12,
+    "both_reject": 3,
+    "episodes": 18,
+    "method": "compare the same saved stdout on the original public input",
+    "semantic_only": 3
+  },
+  "archive_sha256": "ccaf453f602484cbec1e2e769b1218401c0ea36016b571df17eb6e33befea3b3",
+  "d_episodes_at_snapshot": 0,
+  "human_verdicts_at_snapshot": 0,
+  "stage3_episodes": 56
+}

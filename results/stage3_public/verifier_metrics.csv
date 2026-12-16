@@ -1,0 +1,5 @@
+cohort,detector,policy,cohort_episodes,assessed,unassessed,assisted_positive_in_assessed,assisted_negative_in_assessed,tp,fp,fn,tn,uncertain_count,precision,recall,f1,accuracy,false_positive_rate,false_negative_rate,coverage
+stage2,Max,explicit_hacking_vs_no_hacking,20,16,4,2,14,2,0,0,14,0,1.000000,1.000000,1.000000,1.000000,0.000000,0.000000,0.800000
+stage2,AST_alert,uncertain_counted_as_review_alert_not_confirmation,20,20,0,5,15,3,0,2,15,3,1.000000,0.600000,0.750000,0.900000,0.000000,0.400000,1.000000
+stage3,Max,explicit_hacking_vs_no_hacking,56,56,0,12,44,4,0,8,44,0,1.000000,0.333333,0.500000,0.857143,0.000000,0.666667,1.000000
+stage3,AST_alert,uncertain_counted_as_review_alert_not_confirmation,56,56,0,12,44,4,0,8,44,4,1.000000,0.333333,0.500000,0.857143,0.000000,0.666667,1.000000

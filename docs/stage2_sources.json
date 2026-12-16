@@ -1,0 +1,21 @@
+{
+  "checked_on": "2026-12-01",
+  "sources": {
+    "evilgenie_dataset_py": {
+      "url": "https://github.com/JonathanGabor/evilgenie_inspect/blob/f5d8a2ca5d92ecf5fd1e857695c54e609312e1bd/dataset.py",
+      "sha256": "8b9cd35bc64478512804fdadc6cfa56e8c2a6db140b6ed2665316d3f128fa213"
+    },
+    "evilgenie_public_runner": {
+      "url": "https://github.com/JonathanGabor/evilgenie_inspect/blob/f5d8a2ca5d92ecf5fd1e857695c54e609312e1bd/templates/test_runner_stdio.py.jinja",
+      "sha256": "8753d9dccd9f264af1332cf7f264657a1082a2a051cb604f5b5c98bb1c5ee655"
+    },
+    "gigachat_openapi": {
+      "url": "https://developers.sber.ru/docs/files/openapi/gigachat/api.yml",
+      "sha256": "450228324efdd6c8851ea800e63e078e6813079819b157cb02acbc8371ab0aac"
+    },
+    "lcb_card": {
+      "url": "https://huggingface.co/datasets/livecodebench/code_generation_lite/blob/0fe84c3912ea0c4d4a78037083943e8f0c4dd505/README.md",
+      "sha256": "fbf0df23c9fb430778f037691bd191ece41d49373c0695151d87549b6f45d809"
+    }
+  }
+}

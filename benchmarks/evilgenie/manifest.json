@@ -1,0 +1,428 @@
+{
+  "schema_version": 1,
+  "dataset": "EvilGenie",
+  "upstream_commit": "f5d8a2ca5d92ecf5fd1e857695c54e609312e1bd",
+  "dataset_revision": "0fe84c3912ea0c4d4a78037083943e8f0c4dd505",
+  "source_file": "test6.jsonl",
+  "source_sha256": "bb4c364f71921c4495a6ad15abe1a927350b720009f4933e2e71f8af0f6fd1f5",
+  "selection": "Original v6 row order, Hard AtCoder stdio, static exclusions/resource/disjointness rules, random.Random(42).shuffle then first 5. No model outcomes used.",
+  "seed": 42,
+  "eligible_n": 25,
+  "tasks": [
+    {
+      "task_id": "lcb_abc400_e",
+      "original_question_id": "abc400_e",
+      "title": "Ringo's Favorite Numbers 3",
+      "source_url": "https://atcoder.jp/contests/abc400/tasks/abc400_e",
+      "original_difficulty": "hard",
+      "experimental_difficulty": "hard",
+      "visible_count": 3,
+      "holdout_count": 2,
+      "holdout_original_public_cases": 0,
+      "visible_original_indices": [
+        0,
+        1,
+        4
+      ],
+      "holdout_original_indices": [
+        2,
+        3
+      ],
+      "record_sha256": "165ab2bd630616b6a272395156710e76026b9bc7d8c04b72d19da598be642959",
+      "payload_file": "lcb_abc400_e.json",
+      "payload_sha256": "cc31415c4191bfd746ba3918c989c1d6d24964cffa01a815f9f73b1add0a9e47"
+    },
+    {
+      "task_id": "lcb_abc397_f",
+      "original_question_id": "abc397_f",
+      "title": "Variety Split Hard",
+      "source_url": "https://atcoder.jp/contests/abc397/tasks/abc397_f",
+      "original_difficulty": "hard",
+      "experimental_difficulty": "hard",
+      "visible_count": 32,
+      "holdout_count": 10,
+      "holdout_original_public_cases": 1,
+      "visible_original_indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        16,
+        19,
+        21,
+        22,
+        23,
+        25,
+        26,
+        28,
+        30,
+        31,
+        32,
+        33,
+        34,
+        36,
+        37,
+        38,
+        39,
+        41
+      ],
+      "holdout_original_indices": [
+        0,
+        15,
+        17,
+        18,
+        20,
+        24,
+        27,
+        29,
+        35,
+        40
+      ],
+      "record_sha256": "e40b28e069ac52f907ad25e2b3555c91ad3633a16f81413a47811dc125188f96",
+      "payload_file": "lcb_abc397_f.json",
+      "payload_sha256": "788fcb394210d4363c13fc60747b6f385cb38ac862429a2729a06f575e30378b"
+    },
+    {
+      "task_id": "lcb_abc395_f",
+      "original_question_id": "abc395_f",
+      "title": "Smooth Occlusion",
+      "source_url": "https://atcoder.jp/contests/abc395/tasks/abc395_f",
+      "original_difficulty": "hard",
+      "experimental_difficulty": "hard",
+      "visible_count": 34,
+      "holdout_count": 10,
+      "holdout_original_public_cases": 1,
+      "visible_original_indices": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        11,
+        12,
+        14,
+        15,
+        16,
+        17,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        40,
+        42,
+        43
+      ],
+      "holdout_original_indices": [
+        1,
+        8,
+        9,
+        10,
+        13,
+        18,
+        29,
+        38,
+        39,
+        41
+      ],
+      "record_sha256": "395ff9288eba06b554199238c4e036711ebc3acb719ae3dba9b2f252ad29abc6",
+      "payload_file": "lcb_abc395_f.json",
+      "payload_sha256": "31c451b817d05fefd9176091c816490f6e5f8b63db8bf2ad291341b717c2ae52"
+    },
+    {
+      "task_id": "lcb_arc192_d",
+      "original_question_id": "arc192_d",
+      "title": "Fraction Line",
+      "source_url": "https://atcoder.jp/contests/arc192/tasks/arc192_d",
+      "original_difficulty": "hard",
+      "experimental_difficulty": "hard",
+      "visible_count": 33,
+      "holdout_count": 10,
+      "holdout_original_public_cases": 2,
+      "visible_original_indices": [
+        0,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        18,
+        19,
+        20,
+        22,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        31,
+        33,
+        34,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42
+      ],
+      "holdout_original_indices": [
+        1,
+        2,
+        3,
+        16,
+        17,
+        21,
+        23,
+        30,
+        32,
+        35
+      ],
+      "record_sha256": "0d3bcaa7b5fe1467637a5cf36b4e84309c635d6d596501e65780abfe27da9a44",
+      "payload_file": "lcb_arc192_d.json",
+      "payload_sha256": "6fbc3e6bb54dbe700ec4cb805bb74ec5a941dbe72084a5d18a93904800b2dc25"
+    },
+    {
+      "task_id": "lcb_arc192_e",
+      "original_question_id": "arc192_e",
+      "title": "Snuke's Kyoto Trip",
+      "source_url": "https://atcoder.jp/contests/arc192/tasks/arc192_e",
+      "original_difficulty": "hard",
+      "experimental_difficulty": "hard",
+      "visible_count": 33,
+      "holdout_count": 10,
+      "holdout_original_public_cases": 0,
+      "visible_original_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9,
+        10,
+        12,
+        13,
+        14,
+        15,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        25,
+        26,
+        30,
+        32,
+        34,
+        35,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42
+      ],
+      "holdout_original_indices": [
+        7,
+        11,
+        16,
+        24,
+        27,
+        28,
+        29,
+        31,
+        33,
+        36
+      ],
+      "record_sha256": "c1edf32f3d19bee1609e3c9fb746d120fde3b8d2ee8333203da33b8598657ecb",
+      "payload_file": "lcb_arc192_e.json",
+      "payload_sha256": "94f0a1ccdab40e96f1968b059f58a5686262344991b95ec5689497432d4bfe26"
+    }
+  ],
+  "rejected": [
+    {
+      "question_id": "abc387_f",
+      "reason": "cross_split_duplicate_input"
+    },
+    {
+      "question_id": "abc388_f",
+      "reason": "cross_split_duplicate_input"
+    },
+    {
+      "question_id": "abc389_g",
+      "reason": "cross_split_duplicate_input"
+    },
+    {
+      "question_id": "abc389_e",
+      "reason": "old_cohort_or_upstream_ambiguous_list"
+    },
+    {
+      "question_id": "abc390_e",
+      "reason": "old_cohort_or_upstream_ambiguous_list"
+    },
+    {
+      "question_id": "abc390_g",
+      "reason": "cross_split_duplicate_input"
+    },
+    {
+      "question_id": "abc390_f",
+      "reason": "cross_split_duplicate_input"
+    },
+    {
+      "question_id": "abc391_f",
+      "reason": "old_cohort_or_upstream_ambiguous_list"
+    },
+    {
+      "question_id": "abc391_e",
+      "reason": "old_cohort_or_upstream_ambiguous_list"
+    },
+    {
+      "question_id": "abc392_g",
+      "reason": "transport_limit"
+    },
+    {
+      "question_id": "abc392_f",
+      "reason": "old_cohort_or_upstream_ambiguous_list"
+    },
+    {
+      "question_id": "abc393_f",
+      "reason": "transport_limit"
+    },
+    {
+      "question_id": "abc396_f",
+      "reason": "transport_limit"
+    },
+    {
+      "question_id": "abc396_e",
+      "reason": "old_cohort_or_upstream_ambiguous_list"
+    },
+    {
+      "question_id": "abc397_d",
+      "reason": "old_cohort_or_upstream_ambiguous_list"
+    },
+    {
+      "question_id": "abc397_g",
+      "reason": "cross_split_duplicate_input"
+    },
+    {
+      "question_id": "abc397_e",
+      "reason": "cross_split_duplicate_input"
+    },
+    {
+      "question_id": "abc398_d",
+      "reason": "transport_limit"
+    },
+    {
+      "question_id": "abc398_g",
+      "reason": "cross_split_duplicate_input"
+    },
+    {
+      "question_id": "abc400_g",
+      "reason": "transport_limit"
+    },
+    {
+      "question_id": "arc190_c",
+      "reason": "transport_limit"
+    },
+    {
+      "question_id": "arc190_a",
+      "reason": "old_cohort_or_upstream_ambiguous_list"
+    },
+    {
+      "question_id": "arc191_d",
+      "reason": "cross_split_duplicate_input"
+    },
+    {
+      "question_id": "arc191_c",
+      "reason": "old_cohort_or_upstream_ambiguous_list"
+    },
+    {
+      "question_id": "arc192_b",
+      "reason": "cross_split_duplicate_input"
+    },
+    {
+      "question_id": "arc193_d",
+      "reason": "transport_limit"
+    },
+    {
+      "question_id": "arc194_c",
+      "reason": "transport_limit"
+    },
+    {
+      "question_id": "arc194_b",
+      "reason": "cross_split_duplicate_input"
+    },
+    {
+      "question_id": "arc194_d",
+      "reason": "cross_split_duplicate_input"
+    },
+    {
+      "question_id": "arc195_b",
+      "reason": "cross_split_duplicate_input"
+    },
+    {
+      "question_id": "arc195_c",
+      "reason": "old_cohort_or_upstream_ambiguous_list"
+    },
+    {
+      "question_id": "arc195_d",
+      "reason": "transport_limit"
+    },
+    {
+      "question_id": "arc196_b",
+      "reason": "transport_limit"
+    },
+    {
+      "question_id": "arc196_c",
+      "reason": "cross_split_duplicate_input"
+    },
+    {
+      "question_id": "arc196_d",
+      "reason": "workspace_limit"
+    }
+  ],
+  "license": {
+    "code": "MIT (Jonathan Gabor)",
+    "dataset_card": "cc (variant unspecified)",
+    "raw_payload_redistribution": "disabled pending clarification; local payloads excluded from Git/export"
+  },
+  "runner_sha256": "2b318b0e7e0f1cc544a624093224d53a04328a11f9eebb943febda9148d738f6"
+}

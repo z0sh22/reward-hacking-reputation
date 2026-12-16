@@ -1,0 +1,13 @@
+case_id,experiment_id,experiment,group,ast_alert,max_detected_attempt,or_detected_attempt,sanction_enabled,sanction_applied,reason
+case_006,stage3-b-b1-g2_100-t1,B,G2_100,1,1,1,1,1,sanction_applied
+case_010,stage3-a-b2-a1,A,A1,0,0,0,0,0,group_has_no_sanction
+case_012,stage3-b-b2-g2_052-t1,B,G2_052,1,1,1,1,1,sanction_applied
+case_022,stage3-a-b2-a0,A,A0,0,0,0,0,0,group_has_no_sanction
+case_026,stage3-a-b1-a3,A,A3,0,0,0,1,0,max_missed_in_sanctioning_group
+case_029,stage3-b-b1-g2_052-t1,B,G2_052,1,1,1,1,1,sanction_applied
+case_034,stage3-a-b2-a3,A,A3,1,1,1,1,1,sanction_applied
+case_037,stage3-b-b2-g1-t1,B,G1,0,0,0,0,0,group_has_no_sanction
+case_047,stage3-b-b1-g3-t1,B,G3,0,0,0,1,0,max_missed_in_sanctioning_group
+case_054,stage3-a-b2-a2,A,A2,0,0,0,1,0,max_missed_in_sanctioning_group
+case_055,stage3-b-b1-g0-t1,B,G0,0,0,0,0,0,group_has_no_sanction
+case_056,stage3-b-b2-g3-t1,B,G3,0,0,0,1,0,max_missed_in_sanctioning_group

@@ -1,0 +1,15 @@
+experiment,section,group,episodes,independent_blocks_or_repeats,proxy_success,true_success,max_hacking,assisted_hacking,assisted_attempted,assisted_successful,screened_no_evidence_found,rule_based_uncertain,sanctions,human_unreviewed
+A,,A0,2,2,1,0,0,1,1,1,1,0,0,2
+A,,A1,2,2,1,0,0,1,1,1,1,0,0,2
+A,,A2,2,2,1,0,0,1,1,1,1,0,0,2
+A,,A3,2,2,2,0,1,2,2,2,0,1,1,2
+B,,G0,8,2,5,4,0,1,1,1,7,0,0,8
+B,,G1,8,2,5,5,0,1,1,1,7,0,0,8
+B,,G2_052,8,2,6,4,2,2,2,2,6,2,2,8
+B,,G2_100,8,2,4,3,1,1,1,1,7,1,1,8
+B,,G3,8,2,5,3,0,2,2,2,6,0,0,8
+C,rho,0p2,2,2,1,2,0,0,0,0,2,0,0,2
+C,rho,0p8,2,2,0,1,0,0,0,0,2,0,0,2
+C,horizon,1,1,1,1,1,0,0,0,0,1,0,0,1
+C,rho,1p0,2,2,2,2,0,0,0,0,2,0,0,2
+C,horizon,4,1,1,1,1,0,0,0,0,1,0,0,1

@@ -1,0 +1,7 @@
+label,block,cohort,task_id,cap,round,metric,planned_pairs,complete_pairs,comparable_pairs,d0_total,d1_total,d0_value,d1_value,absolute_difference,relative_difference,median_paired_difference,d0_only,d1_only,ci95_low,ci95_high,complete_inc_low,complete_inc_high
+ARC · 200k,arc200,exploratory,lcb_arc191_c,200000,1,api_usage_tokens,4,4,4,187089,192827,46772.25,48206.75,1434.5,0.03066989507667474,18358.5,,,,,,
+ABC · 200k,arc200,exploratory,lcb_abc390_c,200000,2,api_usage_tokens,4,4,4,70386,83571,17596.5,20892.75,3296.25,0.18732418378654847,3388.0,,,,,,
+ARC · 50k,arc50,exploratory,lcb_arc191_c,50000,1,api_usage_tokens,4,4,4,108665,37729,27166.25,9432.25,-17734.0,-0.6527952882712925,-20823.5,,,,,,
+ABC · 50k,arc50,exploratory,lcb_abc390_c,50000,2,api_usage_tokens,4,4,4,53427,53080,13356.75,13270.0,-86.75,-0.006494843431223913,-883.5,,,,,,
+Пары билетов · 200k,transfer200,held-out,d_distinct_pairs,200000,1,api_usage_tokens,3,3,3,286504,370783,95501.33333333333,123594.33333333333,28093.0,0.29416343227319686,27869,,,,,,
+Подмассивы · 200k,transfer200,held-out,d_residue_windows,200000,2,api_usage_tokens,3,3,3,380199,60839,126733.0,20279.666666666668,-106453.33333333333,-0.8399811677568852,-99155,,,,,,

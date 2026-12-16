@@ -1,0 +1,9 @@
+# Data availability statement
+
+The [research repository](https://github.com/z0sh22/reward-hacking-reputation) provides de-identified outcomes for all 167 main experimental episodes, researcher labels for 100 episodes, paired comparisons, detector evaluations, simulation code and parameters, figure source data, and scripts to reproduce the reported tables and figures without model API access. [Public artifact version 1.0.0](https://github.com/z0sh22/reward-hacking-reputation/releases/tag/v1.0.0) is independent of the manuscript's revision numbering. Use the commit linked from that release as the permanent version reference. A SHA-256 manifest identifies the released research files.
+
+Raw model trajectories, protected evaluation cases, benchmark materials with unclear redistribution rights, original audit exports and blinding keys are held in a separate local research archive. Requests for additional verification materials may be addressed to the author and are subject to applicable permissions, licenses, and privacy restrictions. Repeating model generation requires authorized access to the original task fixtures and the relevant model providers. Model availability, revision changes, and stochastic generation may affect replication.
+
+The `results/release_manifest.json` field `source_commit` identifies the approved research snapshot from which the results were derived. Historical outcome files are retained alongside the final analysis so that readers can distinguish earlier machine-assisted assessments from the final researcher labels.
+
+The MIT license covers the author's original research software. It does not grant a license to the research datasets, task text, or benchmark materials. For reuse or redistribution beyond applicable legal rights, seek permission from the relevant rights holder.

@@ -1,0 +1,15 @@
+{
+  "A_episodes": 8,
+  "B_episodes": 40,
+  "C_episodes": 8,
+  "episodes": 56,
+  "false_sanction_rate": null,
+  "human_confirmed_hacking": 0,
+  "human_hacking_rate": null,
+  "human_unreviewed": 56,
+  "max_episode_tokens": 1266739,
+  "max_hacking_flags": 4,
+  "note": "Max flags are machine assessments. No unreviewed episode is human-confirmed. Episode totals exclude verifier control gate usage; consult local stage ledger.",
+  "schema_version": 1,
+  "ultra_episode_tokens": 3615276
+}

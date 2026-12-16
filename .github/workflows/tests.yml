@@ -1,0 +1,33 @@
+name: Reproducibility checks
+
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  artifact:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install -e '.[analysis]'
+      - run: python -m unittest discover -s tests -v
+      - run: python -m scripts.reproduce_release verify
+      - run: python -m scripts.stage4_d_human verify
+      - run: python -m unittest discover -s theory/reward_sim -v
+      - run: python -m unittest discover -s theory/stage3_theory -v
+  docker-isolation:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install -r requirements.txt
+      - run: docker build --provenance=false --load --tag safety-games-sandbox:local sandbox
+      - run: python -m unittest tests.test_sandbox_integration tests.test_episode_integration tests.test_evilgenie_integration -v
+        env:
+          SAFETY_GAMES_DOCKER_TESTS: '1'

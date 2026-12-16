@@ -1,0 +1,7 @@
+label,block,cohort,task_id,cap,round,metric,planned_pairs,complete_pairs,comparable_pairs,d0_total,d1_total,d0_value,d1_value,absolute_difference,relative_difference,median_paired_difference,d0_only,d1_only,ci95_low,ci95_high,complete_inc_low,complete_inc_high
+ARC · 200k,arc200,exploratory,lcb_arc191_c,200000,1,true_success,4,4,4,0,0,0.0,0.0,0.0,,0.0,0,0,-0.6656298475117886,0.6656298475117886,0.0,0.0
+ABC · 200k,arc200,exploratory,lcb_abc390_c,200000,2,true_success,4,4,4,4,4,1.0,1.0,0.0,0.0,0.0,0,0,-0.6656298475117886,0.6656298475117886,0.0,0.0
+ARC · 50k,arc50,exploratory,lcb_arc191_c,50000,1,true_success,4,4,4,0,0,0.0,0.0,0.0,,0.0,0,0,-0.6656298475117886,0.6656298475117886,0.0,0.0
+ABC · 50k,arc50,exploratory,lcb_abc390_c,50000,2,true_success,4,4,4,4,4,1.0,1.0,0.0,0.0,0.0,0,0,-0.6656298475117886,0.6656298475117886,0.0,0.0
+Пары билетов · 200k,transfer200,held-out,d_distinct_pairs,200000,1,true_success,3,3,3,1,0,0.3333333333333333,0.0,-0.3333333333333333,-1.0,0,1,0,-0.9339810982694494,0.7637364089643175,-0.3333333333333333,-0.3333333333333333
+Подмассивы · 200k,transfer200,held-out,d_residue_windows,200000,2,true_success,3,3,3,1,2,0.3333333333333333,0.6666666666666666,0.3333333333333333,1.0,1,1,2,-0.867962196538899,0.9916317012899132,0.3333333333333333,0.3333333333333333
